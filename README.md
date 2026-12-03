@@ -103,7 +103,7 @@ $$
 
 <!-- ── CONTRIBUTION ACTIVITY GRAPH ── -->
 <p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=callmechits&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
+  <img width="100%" src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=callmechits&theme=tokyo-night&hide_border=true&area=true" alt="Activity graph" />
 </p>
 
 <!-- ── SNAKE eating your contribution grid ──
